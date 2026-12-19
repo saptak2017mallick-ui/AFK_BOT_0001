@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "AFK_Bot_1",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "AFK_Bot_16",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
-    "version": "",
+    "ip": "Saptak2026.aternos.me",
+    "port": 41158,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
